@@ -3,9 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Apex Bookshop & Stationers</title>
 </head>
 <body>
-    
+
+    <h2>&#128218; Apex Bookshop &amp; Stationers</h2>
+    <p>Welcome to our school bookshop. Use the quick links below to jump straight to your section:</p>
+    <ul>
+        <li><a href="#story">Story Books Section</a></li>
+        <li><a href="#textbooks">Textbooks Section</a></li>
+        <li><a href="#order">Place an Order</a></li>
+    </ul>
+
+    <hr>
+
+    <!-- Story Books Section -->
+    <h3 id="story">&#128444; Story Books Selection</h3>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Book Cover</th>
+            <th>Book Title &amp; Details</th>
+            <th>Price</th>
+            <th>Availability</th>
+        </tr>
+        <tr>
+            <td>
+                <!-- Open Library cover for The Secret Island by Enid Blyton (ISBN: 9781405272148) -->
+                <img src="https://covers.openlibrary.org/b/isbn/9781405272148-M.jpg"
+                     alt="The Secret Island Cover"
+                     width="70" height="90">
+            </td>
+            <td>
+                <b>The Secret Island</b><br>
+                Author: Enid Blyton<br><br>
+                An exciting adventure story about four children spending their holidays on a hidden island.
+            </td>
+            <td>Rs. 850.00</td>
+            <td><b><font color="green">In Stock</font></b></td>
+        </tr>
+        <tr>
+            <td>
+                <!-- Official Martin Wickramasinghe store cover image -->
+                <img src="https://shop.martinwickramasinghe.com/wp-content/uploads/2023/09/Madol-E-600x908.jpg"
+                     alt="Madol Doova Cover"
+                     width="70" height="90">
+            </td>
+            <td>
+                <b>Madol Duwa</b><br>
+                Author: Martin Wickramasinghe<br><br>
+                A classic Sinhalese novel translated into English, showcasing the lives of teenage boys on an isolated island.
+            </td>
+            <td>Rs. 600.00</td>
+            <td><b><font color="green">In Stock</font></b></td>
+        </tr>
+    </table>
+
+    <br>
+    <a href="#"><b>&#9650; Back to Top</b></a>
+
+    <hr>
+
+    <!-- School Textbooks Section -->
+    <h3 id="textbooks">&#9999; School Textbooks</h3>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Subject</th>
+            <th>Grade</th>
+            <th>Medium</th>
+            <th>Price</th>
+            <th></th>
+        </tr>
+        <tr>
+            <td>Information &amp; Communication Technology (ICT)</td>
+            <td>Grade 10 / 11</td>
+            <td>English Medium</td>
+            <td>Rs. 450.00</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td>Grade 11</td>
+            <td>English Medium</td>
+            <td>Rs. 520.00</td>
+            <td><s>Out of Stock</s></td>
+        </tr>
+    </table>
+
+    <br>
+    <a href="#"><b>&#9650; Back to Top</b></a>
+
+    <hr>
+
+    <!-- Quick Order Reservation Section -->
+    <h3 id="order">&#128203; Quick Order Reservation</h3>
+    <p>Fill out this form to reserve your books before coming to the store.</p>
+
+    <fieldset>
+        <legend>Order Details</legend>
+
+        <label for="admno">Student Admission No:</label><br>
+        <input type="text" id="admno" name="admno" placeholder="e.g. ST-1234"><br><br>
+
+        <label for="book">Select Book to Reserve:</label><br>
+        <select id="book" name="book">
+            <option value="secret_island">The Secret Island (Rs. 850.00)</option>
+            <option value="madol_duwa">Madol Duwa (Rs. 600.00)</option>
+            <option value="ict">ICT Textbook (Rs. 450.00)</option>
+            <option value="maths">Mathematics Textbook (Rs. 520.00)</option>
+        </select><br><br>
+
+        <label for="date">Preferred Collection Date:</label><br>
+        <input type="date" id="date" name="date"><br><br>
+
+        <label for="notes">Special Notes / Instructions:</label><br>
+        <textarea id="notes" name="notes" rows="4" cols="40" placeholder="Any specific requirements..."></textarea><br><br>
+
+        <input type="submit" value="Submit Reservation">
+        <input type="reset" value="Reset Form">
+
+    </fieldset>
+
+    <br>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Apex School Bookshop Management System.</p>
+    </footer>
+
 </body>
 </html>
